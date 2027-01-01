@@ -38,7 +38,8 @@ export async function apiRequest<T>(
   });
 
   const contentType = res.headers.get('content-type') || '';
-  const data = contentType.includes('application/json')
+  const isJson = contentType.includes('application/json');
+  const data = isJson
     ? ((await res.json().catch(() => ({}))) as Record<string, unknown>)
     : ({} as Record<string, unknown>);
 
@@ -48,6 +49,10 @@ export async function apiRequest<T>(
       (typeof data.message === 'string' && data.message) ||
       `Request failed (${res.status})`;
     throw new ApiError(message, res.status, data);
+  }
+
+  if (!isJson) {
+    throw new ApiError('Server API is not available on this host.', 503);
   }
 
   return data as T;

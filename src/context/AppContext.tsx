@@ -226,14 +226,17 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   const refreshCatalog = useCallback(async () => {
     try {
       const data = await apiRequest<BootstrapResponse>('/api/bootstrap');
+      if (!Array.isArray(data?.categories) || !Array.isArray(data?.products) || !data?.settings) {
+        throw new Error('Invalid bootstrap payload');
+      }
       setCategories(data.categories);
       setProducts(data.products);
-      setSellers(data.sellers);
-      setReviews(data.reviews);
-      setPlans(data.plans);
-      setBanners(data.banners);
+      setSellers(Array.isArray(data.sellers) ? data.sellers : []);
+      setReviews(Array.isArray(data.reviews) ? data.reviews : []);
+      setPlans(Array.isArray(data.plans) ? data.plans : []);
+      setBanners(Array.isArray(data.banners) ? data.banners : []);
       setSettings(data.settings);
-      setNeedsAdminSetup(data.needsAdminSetup);
+      setNeedsAdminSetup(Boolean(data.needsAdminSetup));
     } catch {
       try {
         const fallbackRes = await fetch(
@@ -244,12 +247,12 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
           throw new Error('Fallback catalog missing');
         }
         const data = (await fallbackRes.json()) as BootstrapResponse;
-        setCategories(data.categories || []);
-        setProducts(data.products || []);
-        setSellers(data.sellers || []);
-        setReviews(data.reviews || []);
-        setPlans(data.plans || []);
-        setBanners(data.banners || []);
+        setCategories(Array.isArray(data.categories) ? data.categories : []);
+        setProducts(Array.isArray(data.products) ? data.products : []);
+        setSellers(Array.isArray(data.sellers) ? data.sellers : []);
+        setReviews(Array.isArray(data.reviews) ? data.reviews : []);
+        setPlans(Array.isArray(data.plans) ? data.plans : []);
+        setBanners(Array.isArray(data.banners) ? data.banners : []);
         if (data.settings) setSettings(data.settings);
         setNeedsAdminSetup(false);
       } catch (err) {
