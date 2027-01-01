@@ -93,7 +93,10 @@ export function detectNetworkLabel(phone: string): { network: PaymentNetwork; la
 export function safeImageUrl(url: string | undefined): string {
   if (!url) return '';
   const trimmed = url.trim();
-  if (trimmed.startsWith('/uploads/') || trimmed.startsWith('/src/assets/')) return trimmed;
+  if (trimmed.startsWith('/uploads/') || trimmed.startsWith('/src/assets/')) {
+    const base = import.meta.env.BASE_URL || '/';
+    return `${base}${trimmed.slice(1)}`;
+  }
   if (/^https?:\/\//i.test(trimmed)) return trimmed;
   return '';
 }

@@ -31,7 +31,7 @@ import { useApp } from '../context/AppContext.tsx';
 import { ProductCard } from '../components/ProductCard.tsx';
 import { buildWhatsAppUrl, formatUgx } from '../lib/format.ts';
 
-const HERO_IMG = '/src/assets/images/hero_marketplace_banner_1798386916786.jpg';
+const HERO_IMG = `${import.meta.env.BASE_URL || '/'}src/assets/images/hero_marketplace_banner_1798386916786.jpg`;
 
 const CATEGORY_ICON_MAP: Record<string, typeof Smartphone> = {
   Smartphone,

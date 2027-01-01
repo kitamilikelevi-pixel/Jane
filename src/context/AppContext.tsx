@@ -134,9 +134,24 @@ function updateDocumentMeta(pathname: string, settings: PlatformSettings): void 
   document.title = titles[pathname] || `${settings.siteName} — ${settings.slogan}`;
 }
 
+const APP_BASE = (import.meta.env.BASE_URL || '/').replace(/\/+$/, '');
+
+function stripBasePath(pathname: string): string {
+  if (APP_BASE && pathname.startsWith(APP_BASE)) {
+    const rest = pathname.slice(APP_BASE.length);
+    return rest.startsWith('/') ? rest : `/${rest}`;
+  }
+  return pathname || '/';
+}
+
+function withBasePath(pathWithQuery: string): string {
+  const normalized = pathWithQuery.startsWith('/') ? pathWithQuery : `/${pathWithQuery}`;
+  return APP_BASE ? `${APP_BASE}${normalized}` : normalized;
+}
+
 export function AppProvider({ children }: { children: React.ReactNode }) {
   const [fullPath, setFullPath] = useState<string>(
-    () => `${window.location.pathname}${window.location.search}`,
+    () => `${stripBasePath(window.location.pathname)}${window.location.search}`,
   );
   const [loading, setLoading] = useState(true);
   const [categories, setCategories] = useState<Category[]>([]);
@@ -219,8 +234,30 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       setBanners(data.banners);
       setSettings(data.settings);
       setNeedsAdminSetup(data.needsAdminSetup);
-    } catch (err) {
-      showToast(err instanceof Error ? err.message : 'Unable to load marketplace catalog.', 'error');
+    } catch {
+      try {
+        const fallbackRes = await fetch(
+          `${import.meta.env.BASE_URL || '/'}bootstrap-fallback.json`,
+          { cache: 'no-store' },
+        );
+        if (!fallbackRes.ok) {
+          throw new Error('Fallback catalog missing');
+        }
+        const data = (await fallbackRes.json()) as BootstrapResponse;
+        setCategories(data.categories || []);
+        setProducts(data.products || []);
+        setSellers(data.sellers || []);
+        setReviews(data.reviews || []);
+        setPlans(data.plans || []);
+        setBanners(data.banners || []);
+        if (data.settings) setSettings(data.settings);
+        setNeedsAdminSetup(false);
+      } catch (err) {
+        showToast(
+          err instanceof Error ? err.message : 'Unable to load marketplace catalog.',
+          'error',
+        );
+      }
     } finally {
       setLoading(false);
     }
@@ -232,7 +269,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     const onPop = () => {
-      setFullPath(`${window.location.pathname}${window.location.search}`);
+      setFullPath(`${stripBasePath(window.location.pathname)}${window.location.search}`);
     };
     window.addEventListener('popstate', onPop);
     return () => window.removeEventListener('popstate', onPop);
@@ -252,8 +289,9 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
   const navigate = useCallback((target: string) => {
     const normalized = target.startsWith('/') ? target : `/${target}`;
-    if (window.location.pathname + window.location.search !== normalized) {
-      window.history.pushState({}, '', normalized);
+    const browserPath = withBasePath(normalized);
+    if (window.location.pathname + window.location.search !== browserPath) {
+      window.history.pushState({}, '', browserPath);
     }
     setFullPath(normalized);
     setCartDrawerOpen(false);
