@@ -332,13 +332,49 @@ export interface OutboundNotificationLog {
   id: string;
   orderId: string;
   orderNumber: string;
-  channel: 'email' | 'sms';
+  channel: 'email' | 'sms' | 'whatsapp';
+  audience?: 'customer' | 'seller' | 'admin' | 'delivery' | 'all' | string;
   recipient: string;
-  event: 'order_placed' | 'payment_confirmed' | 'status_updated';
+  event: 'order_placed' | 'payment_confirmed' | 'status_updated' | string;
   provider: string;
-  status: 'sent' | 'not_configured' | 'failed' | 'skipped';
+  status: 'sent' | 'not_configured' | 'failed' | 'skipped' | 'queued';
   messagePreview: string;
   error?: string | null;
+  createdAt: string;
+}
+
+export interface NotificationPreferences {
+  emailEnabled: boolean;
+  smsEnabled: boolean;
+  whatsappFutureEnabled?: boolean;
+  orderUpdates: boolean;
+  rfqQuotes: boolean;
+  messages: boolean;
+  subscriptions: boolean;
+  announcements: boolean;
+  promotions: boolean;
+}
+
+export interface NotificationTemplate {
+  id: string;
+  eventKey: string;
+  label: string;
+  audience: string;
+  subject: string;
+  emailBody: string;
+  smsBody: string;
+  mandatory?: boolean;
+  active: boolean;
+  updatedAt?: string;
+}
+
+export interface AdminAnnouncement {
+  id: string;
+  title: string;
+  body: string;
+  audience: string;
+  channels: string[];
+  recipientCount: number;
   createdAt: string;
 }
 

@@ -1,0 +1,32 @@
+services:
+  - type: web
+    name: kisakye-digital-marketplace
+    runtime: node
+    plan: starter
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 22.24.0
+      - key: SSENTEZO_BASE_URL
+        value: https://wallet.ssentezo.com/api
+      - key: SSENTEZO_API_USER
+        sync: false
+      - key: SSENTEZO_API_KEY
+        sync: false
+      - key: SSENTEZO_WEBHOOK_SECRET
+        sync: false
+      - key: SSENTEZO_PROXY_URL
+        sync: false
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSCODE
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: EMAIL_FROM
+        value: orders@kisakyedigital.ug
+      - key: RESEND_API_KEY
+        sync: false
