@@ -1,0 +1,6 @@
+{
+  "name": "Kisakye Digital Marketplace",
+  "description": "Uganda's modern multi-vendor digital marketplace with MTN and Airtel Mobile Money payments via Ssentezo, seller dashboards, subscriptions, and admin controls. Move with the Generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
