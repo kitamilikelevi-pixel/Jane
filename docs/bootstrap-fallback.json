@@ -1,0 +1,1030 @@
+{
+  "categories": [
+    {
+      "id": "cat_phones",
+      "slug": "phones-and-smartphones",
+      "name": "Phones & Smartphones",
+      "description": "5G smartphones, dual-SIM Android devices, and flagship handsets.",
+      "icon": "Smartphone",
+      "createdBy": "system",
+      "createdAt": "2026-11-28T13:25:08.598Z"
+    },
+    {
+      "id": "cat_computers",
+      "slug": "computers-and-laptops",
+      "name": "Computers & Laptops",
+      "description": "Business ultrabooks, student laptops, desktops, and monitors.",
+      "icon": "Laptop",
+      "createdBy": "system",
+      "createdAt": "2026-11-28T13:25:08.598Z"
+    },
+    {
+      "id": "cat_chargers",
+      "slug": "chargers-and-cables",
+      "name": "Chargers & Cables",
+      "description": "GaN wall adapters, fast-charge Type-C cords, and car chargers.",
+      "icon": "Cable",
+      "createdBy": "system",
+      "createdAt": "2026-11-28T13:25:08.598Z"
+    },
+    {
+      "id": "cat_audio",
+      "slug": "earphones-and-headphones",
+      "name": "Earphones & Headphones",
+      "description": "Active noise-canceling headphones, earbuds, and studio headsets.",
+      "icon": "Headphones",
+      "createdBy": "system",
+      "createdAt": "2026-11-28T13:25:08.598Z"
+    },
+    {
+      "id": "cat_storage",
+      "slug": "memory-cards-and-flash-disks",
+      "name": "Memory Cards & Flash Disks",
+      "description": "High-speed microSD cards, USB 3.2 flash drives, and SSDs.",
+      "icon": "HardDrive",
+      "createdBy": "system",
+      "createdAt": "2026-11-28T13:25:08.598Z"
+    },
+    {
+      "id": "cat_powerbanks",
+      "slug": "power-banks",
+      "name": "Power Banks",
+      "description": "High-capacity portable power packs built for reliable backup.",
+      "icon": "BatteryCharging",
+      "createdBy": "system",
+      "createdAt": "2026-11-28T13:25:08.598Z"
+    },
+    {
+      "id": "cat_protectors",
+      "slug": "screen-protectors",
+      "name": "Screen Protectors",
+      "description": "Tempered glass shields, privacy films, and camera lens guards.",
+      "icon": "ShieldCheck",
+      "createdBy": "system",
+      "createdAt": "2026-11-28T13:25:08.598Z"
+    },
+    {
+      "id": "cat_electronics",
+      "slug": "electronics",
+      "name": "Electronics",
+      "description": "Smart TVs, routers, solar inverters, and everyday tech.",
+      "icon": "Cpu",
+      "createdBy": "system",
+      "createdAt": "2026-11-28T13:25:08.598Z"
+    },
+    {
+      "id": "cat_appliances",
+      "slug": "home-appliances",
+      "name": "Home Appliances",
+      "description": "Modern kitchen kettles, blenders, irons, and home essentials.",
+      "icon": "Home",
+      "createdBy": "system",
+      "createdAt": "2026-11-28T13:25:08.598Z"
+    },
+    {
+      "id": "cat_accessories",
+      "slug": "accessories",
+      "name": "Accessories",
+      "description": "Laptop sleeves, phone cases, tripods, hubs, and stands.",
+      "icon": "Watch",
+      "createdBy": "system",
+      "createdAt": "2026-11-28T13:25:08.598Z"
+    },
+    {
+      "id": "cat_other",
+      "slug": "other-products",
+      "name": "Other Products",
+      "description": "Curated lifestyle finds and seasonal marketplace specials.",
+      "icon": "Package",
+      "createdBy": "system",
+      "createdAt": "2026-11-28T13:25:08.598Z"
+    },
+    {
+      "id": "cat_fashion",
+      "slug": "fashion-and-clothing",
+      "name": "Fashion & Clothing",
+      "description": "Men, women, and kids wear sourced locally and internationally.",
+      "icon": "Package",
+      "createdBy": "system",
+      "createdAt": "2026-12-28T14:26:14.251Z"
+    },
+    {
+      "id": "cat_shoes",
+      "slug": "shoes-and-footwear",
+      "name": "Shoes & Footwear",
+      "description": "Sneakers, office leather shoes, sandals, and wholesale bundles.",
+      "icon": "Package",
+      "createdBy": "system",
+      "createdAt": "2026-12-28T14:26:14.251Z"
+    },
+    {
+      "id": "cat_beauty",
+      "slug": "beauty-products",
+      "name": "Beauty Products",
+      "description": "Skincare, fragrances, haircare, and salon wholesale supplies.",
+      "icon": "Package",
+      "createdBy": "system",
+      "createdAt": "2026-12-28T14:26:14.251Z"
+    },
+    {
+      "id": "cat_furniture",
+      "slug": "furniture",
+      "name": "Furniture",
+      "description": "Home, office desks, ergonomic chairs, and storage fittings.",
+      "icon": "Home",
+      "createdBy": "system",
+      "createdAt": "2026-12-28T14:26:14.251Z"
+    },
+    {
+      "id": "cat_automotive",
+      "slug": "automotive-products",
+      "name": "Automotive Products",
+      "description": "Vehicle accessories, dash cams, tyres, chargers, and spare parts.",
+      "icon": "Package",
+      "createdBy": "system",
+      "createdAt": "2026-12-28T14:26:14.251Z"
+    },
+    {
+      "id": "cat_agriculture",
+      "slug": "agricultural-products",
+      "name": "Agricultural Products",
+      "description": "Solar pumps, farm tools, seeds, packaging, and bulk agri-supplies.",
+      "icon": "Package",
+      "createdBy": "system",
+      "createdAt": "2026-12-28T14:26:14.251Z"
+    },
+    {
+      "id": "cat_industrial",
+      "slug": "industrial-equipment",
+      "name": "Industrial Equipment",
+      "description": "Power tools, solar inverters, generators, and commercial machinery.",
+      "icon": "Cpu",
+      "createdBy": "system",
+      "createdAt": "2026-12-28T14:26:14.251Z"
+    },
+    {
+      "id": "cat_wholesale",
+      "slug": "wholesale-goods",
+      "name": "Wholesale Goods",
+      "description": "Carton lots, distributor stock, and bulk merchandise priced by MOQ.",
+      "icon": "Package",
+      "createdBy": "system",
+      "createdAt": "2026-12-28T14:26:14.251Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_01",
+      "sku": "KDM-PHN-001",
+      "name": "Titan Pro 5G Smartphone (256GB)",
+      "slug": "titan-pro-5g-smartphone-256gb",
+      "categoryId": "cat_phones",
+      "categoryName": "Phones & Smartphones",
+      "sellerId": "seller_kisakye_official",
+      "sellerName": "Kisakye Official Store",
+      "isOfficialStore": true,
+      "priceUgx": 3450000,
+      "compareAtPriceUgx": 3750000,
+      "stock": 14,
+      "description": "Deep cobalt titanium frame with a 6.7-inch 120Hz OLED display, dual-SIM 5G support across MTN and Airtel Uganda, triple-lens camera array, and all-day battery capacity. Backed by a 12-month warranty from Kisakye Official Store.",
+      "specs": [
+        "256GB Storage · 8GB RAM",
+        "6.7\" Super OLED 120Hz Display",
+        "Dual Nano-SIM + eSIM (5G Ready)",
+        "5000mAh Battery · 45W Fast Charge",
+        "12-Month Local Warranty"
+      ],
+      "images": [
+        "/src/assets/images/prod_smartphone_pro_1798386917206.jpg",
+        "/src/assets/images/hero_marketplace_banner_1798386916786.jpg"
+      ],
+      "featured": true,
+      "isNewArrival": true,
+      "isSpecialOffer": true,
+      "condition": "Brand New",
+      "ratingAvg": 4.9,
+      "reviewCount": 2,
+      "createdAt": "2026-12-24T13:25:08.769Z",
+      "updatedAt": "2026-12-27T13:25:08.769Z",
+      "sellingMode": "both",
+      "moq": 5,
+      "wholesaleTiers": [
+        {
+          "minQty": 5,
+          "unitPriceUgx": 3174000
+        },
+        {
+          "minQty": 20,
+          "unitPriceUgx": 2932500
+        },
+        {
+          "minQty": 50,
+          "unitPriceUgx": 2691000
+        }
+      ],
+      "approvalStatus": "approved",
+      "isFlashSale": true,
+      "views": 0
+    },
+    {
+      "id": "prod_02",
+      "sku": "KDM-LAP-002",
+      "name": "AeroBook 14 Ultrabook (Core i7 · 16GB)",
+      "slug": "aerobook-14-ultrabook-i7-16gb",
+      "categoryId": "cat_computers",
+      "categoryName": "Computers & Laptops",
+      "sellerId": "seller_kisakye_official",
+      "sellerName": "Kisakye Official Store",
+      "isOfficialStore": true,
+      "priceUgx": 3890000,
+      "compareAtPriceUgx": 4200000,
+      "stock": 9,
+      "description": "Slim brushed aluminum laptop engineered for speed and portability. Features a crisp matte anti-glare display, backlit keyboard, Thunderbolt USB-C ports, and up to 14 hours of unplugged productivity.",
+      "specs": [
+        "Intel Core i7 13th Gen · 16GB DDR5",
+        "512GB NVMe PCIe Gen 4 SSD",
+        "14\" 2.2K Anti-Glare IPS Display",
+        "Weight: 1.28 kg · Aluminum Unibody",
+        "Free Laptop Sleeve Included"
+      ],
+      "images": [
+        "/src/assets/images/prod_laptop_ultrabook_1798386917181.jpg",
+        "/src/assets/images/hero_marketplace_banner_1798386916786.jpg"
+      ],
+      "featured": true,
+      "isNewArrival": true,
+      "isSpecialOffer": false,
+      "condition": "Brand New",
+      "ratingAvg": 4.8,
+      "reviewCount": 1,
+      "createdAt": "2026-12-22T13:25:08.769Z",
+      "updatedAt": "2026-12-26T13:25:08.769Z",
+      "sellingMode": "both",
+      "moq": 5,
+      "wholesaleTiers": [
+        {
+          "minQty": 5,
+          "unitPriceUgx": 3578800
+        },
+        {
+          "minQty": 20,
+          "unitPriceUgx": 3306500
+        },
+        {
+          "minQty": 50,
+          "unitPriceUgx": 3034200
+        }
+      ],
+      "approvalStatus": "approved",
+      "isFlashSale": false,
+      "views": 0
+    },
+    {
+      "id": "prod_03",
+      "sku": "KDM-AUD-003",
+      "name": "StudioPulse ANC Wireless Headphones",
+      "slug": "studiopulse-anc-wireless-headphones",
+      "categoryId": "cat_audio",
+      "categoryName": "Earphones & Headphones",
+      "sellerId": "seller_nile_home",
+      "sellerName": "Nile Home & Audio",
+      "isOfficialStore": false,
+      "priceUgx": 420000,
+      "compareAtPriceUgx": 495000,
+      "stock": 22,
+      "description": "Balanced over-ear studio acoustics wrapped in matte navy leatherette cushions. Active noise cancellation blocks traffic and office chatter while multipoint Bluetooth switches cleanly between phone and laptop.",
+      "specs": [
+        "Hybrid Active Noise Cancellation",
+        "42 Hours Playback (ANC Off)",
+        "USB-C Quick Charge (10m = 5h)",
+        "Dual-Device Bluetooth 5.3"
+      ],
+      "images": [
+        "/src/assets/images/prod_headphones_wireless_1798386918243.jpg"
+      ],
+      "featured": true,
+      "isNewArrival": false,
+      "isSpecialOffer": true,
+      "condition": "Brand New",
+      "ratingAvg": 4.7,
+      "reviewCount": 1,
+      "createdAt": "2026-12-16T13:25:08.769Z",
+      "updatedAt": "2026-12-25T13:25:08.769Z",
+      "sellingMode": "both",
+      "moq": 5,
+      "wholesaleTiers": [
+        {
+          "minQty": 5,
+          "unitPriceUgx": 386400
+        },
+        {
+          "minQty": 20,
+          "unitPriceUgx": 357000
+        },
+        {
+          "minQty": 50,
+          "unitPriceUgx": 327600
+        }
+      ],
+      "approvalStatus": "approved",
+      "isFlashSale": true,
+      "views": 0
+    },
+    {
+      "id": "prod_04",
+      "sku": "KDM-PWR-004",
+      "name": "65W GaN Charger + 20,000mAh Power Bank Kit",
+      "slug": "65w-gan-charger-power-bank-kit",
+      "categoryId": "cat_powerbanks",
+      "categoryName": "Power Banks",
+      "sellerId": "seller_kampala_tech",
+      "sellerName": "Kampala Tech Hub",
+      "isOfficialStore": false,
+      "priceUgx": 245000,
+      "compareAtPriceUgx": 290000,
+      "stock": 38,
+      "description": "Complete travel power bundle combining a high-capacity 20,000mAh matte white power bank, dual-port 65W GaN wall charger, and a 2-meter braided USB-C cable capable of powering phones, tablets, and ultrabooks.",
+      "specs": [
+        "20,000mAh Lithium-Polymer Core",
+        "65W PD 3.0 GaN Wall Adapter",
+        "2m Nylon-Braided 100W USB-C Cable",
+        "Surge & Thermal Protection"
+      ],
+      "images": [
+        "/src/assets/images/prod_powerbank_charger_1798386917694.jpg"
+      ],
+      "featured": true,
+      "isNewArrival": true,
+      "isSpecialOffer": true,
+      "condition": "Brand New",
+      "ratingAvg": 4.9,
+      "reviewCount": 1,
+      "createdAt": "2026-12-25T13:25:08.769Z",
+      "updatedAt": "2026-12-27T13:25:08.769Z",
+      "sellingMode": "both",
+      "moq": 5,
+      "wholesaleTiers": [
+        {
+          "minQty": 5,
+          "unitPriceUgx": 225400
+        },
+        {
+          "minQty": 20,
+          "unitPriceUgx": 208300
+        },
+        {
+          "minQty": 50,
+          "unitPriceUgx": 191100
+        }
+      ],
+      "approvalStatus": "approved",
+      "isFlashSale": true,
+      "views": 0
+    },
+    {
+      "id": "prod_05",
+      "sku": "KDM-HOM-005",
+      "name": "Nordic Smart Kettle & Brewer Set",
+      "slug": "nordic-smart-kettle-brewer-set",
+      "categoryId": "cat_appliances",
+      "categoryName": "Home Appliances",
+      "sellerId": "seller_nile_home",
+      "sellerName": "Nile Home & Audio",
+      "isOfficialStore": false,
+      "priceUgx": 560000,
+      "compareAtPriceUgx": 640000,
+      "stock": 11,
+      "description": "Precision temperature-control matte white gooseneck electric kettle paired with a brushed stainless steel countertop coffee & tea station. Engineered for low wattage efficiency and modern Ugandan kitchens.",
+      "specs": [
+        "1.0L Food-Grade Stainless Kettle",
+        "Digital Temp Hold (40°C – 100°C)",
+        "UK 3-Pin Standard Plug (220–240V)",
+        "Auto Boil-Dry Safety Shutoff"
+      ],
+      "images": [
+        "/src/assets/images/prod_home_appliances_1798386918148.jpg"
+      ],
+      "featured": true,
+      "isNewArrival": false,
+      "isSpecialOffer": true,
+      "condition": "Brand New",
+      "ratingAvg": 5,
+      "reviewCount": 1,
+      "createdAt": "2026-12-13T13:25:08.769Z",
+      "updatedAt": "2026-12-24T13:25:08.769Z",
+      "sellingMode": "both",
+      "moq": 5,
+      "wholesaleTiers": [
+        {
+          "minQty": 5,
+          "unitPriceUgx": 515200
+        },
+        {
+          "minQty": 20,
+          "unitPriceUgx": 476000
+        },
+        {
+          "minQty": 50,
+          "unitPriceUgx": 436800
+        }
+      ],
+      "approvalStatus": "approved",
+      "isFlashSale": true,
+      "views": 0
+    },
+    {
+      "id": "prod_06",
+      "sku": "KDM-CHG-006",
+      "name": "FastCharge 100W Braided Cable Pack (2m)",
+      "slug": "fastcharge-100w-braided-cable-pack",
+      "categoryId": "cat_chargers",
+      "categoryName": "Chargers & Cables",
+      "sellerId": "seller_kampala_tech",
+      "sellerName": "Kampala Tech Hub",
+      "isOfficialStore": false,
+      "priceUgx": 65000,
+      "stock": 60,
+      "description": "Reinforced dual-USB-C fast-charging cable kit built to withstand heavy daily bending. Supports Power Delivery up to 100W for laptops, tablets, and flagship smartphones.",
+      "specs": [
+        "100W E-Marker Smart Chip",
+        "480Mbps Data Sync",
+        "Reinforced Aluminum Connectors",
+        "Length: 2 Meters (White)"
+      ],
+      "images": [
+        "/src/assets/images/prod_powerbank_charger_1798386917694.jpg"
+      ],
+      "featured": false,
+      "isNewArrival": true,
+      "isSpecialOffer": false,
+      "condition": "Brand New",
+      "ratingAvg": 4.6,
+      "reviewCount": 0,
+      "createdAt": "2026-12-26T13:25:08.769Z",
+      "updatedAt": "2026-12-27T13:25:08.769Z",
+      "sellingMode": "both",
+      "moq": 5,
+      "wholesaleTiers": [
+        {
+          "minQty": 5,
+          "unitPriceUgx": 59800
+        },
+        {
+          "minQty": 20,
+          "unitPriceUgx": 55300
+        },
+        {
+          "minQty": 50,
+          "unitPriceUgx": 50700
+        }
+      ],
+      "approvalStatus": "approved",
+      "isFlashSale": false,
+      "views": 0
+    },
+    {
+      "id": "prod_07",
+      "sku": "KDM-STR-007",
+      "name": "UltraSpeed 256GB microSDXC Card + Reader",
+      "slug": "ultraspeed-256gb-microsdxc-card",
+      "categoryId": "cat_storage",
+      "categoryName": "Memory Cards & Flash Disks",
+      "sellerId": "seller_kampala_tech",
+      "sellerName": "Kampala Tech Hub",
+      "isOfficialStore": false,
+      "priceUgx": 118000,
+      "compareAtPriceUgx": 140000,
+      "stock": 44,
+      "description": "Expand smartphone, camera, or drone storage with reliable A2-rated 256GB microSD memory supporting smooth 4K video recording and rapid app loading.",
+      "specs": [
+        "256GB Capacity · Class 10 / U3 / V30",
+        "Up to 170MB/s Read Speed",
+        "Shock, Water & X-Ray Proof",
+        "Includes SD Adapter"
+      ],
+      "images": [],
+      "visualKey": "storage",
+      "featured": false,
+      "isNewArrival": true,
+      "isSpecialOffer": true,
+      "condition": "Brand New",
+      "ratingAvg": 4.8,
+      "reviewCount": 0,
+      "createdAt": "2026-12-23T13:25:08.769Z",
+      "updatedAt": "2026-12-26T13:25:08.769Z",
+      "sellingMode": "both",
+      "moq": 5,
+      "wholesaleTiers": [
+        {
+          "minQty": 5,
+          "unitPriceUgx": 108600
+        },
+        {
+          "minQty": 20,
+          "unitPriceUgx": 100300
+        },
+        {
+          "minQty": 50,
+          "unitPriceUgx": 92000
+        }
+      ],
+      "approvalStatus": "approved",
+      "isFlashSale": true,
+      "views": 0
+    },
+    {
+      "id": "prod_08",
+      "sku": "KDM-SCR-008",
+      "name": "Sapphire Matte Privacy Screen Protector (2-Pack)",
+      "slug": "sapphire-matte-privacy-screen-protector",
+      "categoryId": "cat_protectors",
+      "categoryName": "Screen Protectors",
+      "sellerId": "seller_kisakye_official",
+      "sellerName": "Kisakye Official Store",
+      "isOfficialStore": true,
+      "priceUgx": 42000,
+      "stock": 95,
+      "description": "9H hardened tempered glass with a 28-degree anti-spy filter and oleophobic anti-fingerprint finish. Comes with a snap-on alignment frame for bubble-free installation at home.",
+      "specs": [
+        "9H Scratch-Resistant Tempered Glass",
+        "28° Side-Angle Privacy Tint",
+        "Oleophobic Smudge Coating",
+        "2 Shields + Cleaning Kit"
+      ],
+      "images": [],
+      "visualKey": "protector",
+      "featured": false,
+      "isNewArrival": false,
+      "isSpecialOffer": false,
+      "condition": "Brand New",
+      "ratingAvg": 4.7,
+      "reviewCount": 0,
+      "createdAt": "2026-12-14T13:25:08.769Z",
+      "updatedAt": "2026-12-24T13:25:08.769Z",
+      "sellingMode": "both",
+      "moq": 5,
+      "wholesaleTiers": [
+        {
+          "minQty": 5,
+          "unitPriceUgx": 38600
+        },
+        {
+          "minQty": 20,
+          "unitPriceUgx": 35700
+        },
+        {
+          "minQty": 50,
+          "unitPriceUgx": 32800
+        }
+      ],
+      "approvalStatus": "approved",
+      "isFlashSale": false,
+      "views": 0
+    },
+    {
+      "id": "prod_09",
+      "sku": "KDM-ELC-009",
+      "name": "Dual-Band Wi-Fi 6 Gigabit Mesh Router",
+      "slug": "dual-band-wifi-6-gigabit-mesh-router",
+      "categoryId": "cat_electronics",
+      "categoryName": "Electronics",
+      "sellerId": "seller_kisakye_official",
+      "sellerName": "Kisakye Official Store",
+      "isOfficialStore": true,
+      "priceUgx": 310000,
+      "compareAtPriceUgx": 355000,
+      "stock": 18,
+      "description": "Upgrade home or office internet with AX3000 dual-band Wi-Fi 6 throughput, strong wall penetration, and effortless setup compatible with fiber and 4G/5G ISP modems in Uganda.",
+      "specs": [
+        "AX3000 Speed (Up to 2976 Mbps)",
+        "4 High-Gain External Antennas",
+        "Gigabit WAN + 3 LAN Ports",
+        "WPA3 Network Security"
+      ],
+      "images": [],
+      "visualKey": "electronics",
+      "featured": true,
+      "isNewArrival": true,
+      "isSpecialOffer": false,
+      "condition": "Brand New",
+      "ratingAvg": 4.9,
+      "reviewCount": 0,
+      "createdAt": "2026-12-21T13:25:08.769Z",
+      "updatedAt": "2026-12-27T13:25:08.769Z",
+      "sellingMode": "both",
+      "moq": 5,
+      "wholesaleTiers": [
+        {
+          "minQty": 5,
+          "unitPriceUgx": 285200
+        },
+        {
+          "minQty": 20,
+          "unitPriceUgx": 263500
+        },
+        {
+          "minQty": 50,
+          "unitPriceUgx": 241800
+        }
+      ],
+      "approvalStatus": "approved",
+      "isFlashSale": false,
+      "views": 0
+    },
+    {
+      "id": "prod_10",
+      "sku": "KDM-ACC-010",
+      "name": "7-in-1 Aluminum USB-C Hub & Stand",
+      "slug": "7-in-1-aluminum-usb-c-hub-stand",
+      "categoryId": "cat_accessories",
+      "categoryName": "Accessories",
+      "sellerId": "seller_kampala_tech",
+      "sellerName": "Kampala Tech Hub",
+      "isOfficialStore": false,
+      "priceUgx": 135000,
+      "stock": 27,
+      "description": "Anodized aluminum adapter adding 4K HDMI, Gigabit Ethernet, SD/microSD readers, dual USB 3.0 ports, and 100W pass-through charging to any USB-C laptop or tablet.",
+      "specs": [
+        "4K@60Hz HDMI Output",
+        "100W PD Pass-Through Port",
+        "SD + microSD Simultaneous Read",
+        "Machined Alloy Cooling Shell"
+      ],
+      "images": [],
+      "visualKey": "accessory",
+      "featured": false,
+      "isNewArrival": false,
+      "isSpecialOffer": false,
+      "condition": "Brand New",
+      "ratingAvg": 4.6,
+      "reviewCount": 0,
+      "createdAt": "2026-12-10T13:25:08.769Z",
+      "updatedAt": "2026-12-22T13:25:08.769Z",
+      "sellingMode": "both",
+      "moq": 5,
+      "wholesaleTiers": [
+        {
+          "minQty": 5,
+          "unitPriceUgx": 124200
+        },
+        {
+          "minQty": 20,
+          "unitPriceUgx": 114800
+        },
+        {
+          "minQty": 50,
+          "unitPriceUgx": 105300
+        }
+      ],
+      "approvalStatus": "approved",
+      "isFlashSale": false,
+      "views": 0
+    },
+    {
+      "id": "prod_11",
+      "sku": "KDM-PHN-011",
+      "name": "Galaxy Edge S-Series (128GB · Blue)",
+      "slug": "galaxy-edge-s-series-128gb-blue",
+      "categoryId": "cat_phones",
+      "categoryName": "Phones & Smartphones",
+      "sellerId": "seller_kisakye_official",
+      "sellerName": "Kisakye Official Store",
+      "isOfficialStore": true,
+      "priceUgx": 2150000,
+      "compareAtPriceUgx": 2400000,
+      "stock": 16,
+      "description": "Compact flagship smartphone featuring IP68 water resistance, sharp telephoto optics, and seamless compatibility with Ugandan 4G/5G networks.",
+      "specs": [
+        "128GB Storage · 8GB RAM",
+        "6.2\" Dynamic AMOLED 120Hz",
+        "IP68 Water & Dust Resistance",
+        "Wireless Charging Support"
+      ],
+      "images": [
+        "/src/assets/images/prod_smartphone_pro_1798386917206.jpg"
+      ],
+      "featured": false,
+      "isNewArrival": false,
+      "isSpecialOffer": true,
+      "condition": "Brand New",
+      "ratingAvg": 4.8,
+      "reviewCount": 0,
+      "createdAt": "2026-12-08T13:25:08.769Z",
+      "updatedAt": "2026-12-23T13:25:08.769Z",
+      "sellingMode": "both",
+      "moq": 5,
+      "wholesaleTiers": [
+        {
+          "minQty": 5,
+          "unitPriceUgx": 1978000
+        },
+        {
+          "minQty": 20,
+          "unitPriceUgx": 1827500
+        },
+        {
+          "minQty": 50,
+          "unitPriceUgx": 1677000
+        }
+      ],
+      "approvalStatus": "approved",
+      "isFlashSale": true,
+      "views": 0
+    },
+    {
+      "id": "prod_12",
+      "sku": "KDM-OTH-012",
+      "name": "Smart LED Desk Lamp with Wireless Pad",
+      "slug": "smart-led-desk-lamp-wireless-pad",
+      "categoryId": "cat_other",
+      "categoryName": "Other Products",
+      "sellerId": "seller_nile_home",
+      "sellerName": "Nile Home & Audio",
+      "isOfficialStore": false,
+      "priceUgx": 145000,
+      "stock": 19,
+      "description": "Flicker-free adjustable color temperature study lamp with an integrated 15W Qi wireless charging base for smartphones and earbuds.",
+      "specs": [
+        "3 Color Temps (3000K – 6000K)",
+        "Built-in 15W Qi Wireless Pad",
+        "Stepless Touch Dimmer",
+        "USB-A Auxiliary Output"
+      ],
+      "images": [],
+      "visualKey": "other",
+      "featured": false,
+      "isNewArrival": true,
+      "isSpecialOffer": false,
+      "condition": "Brand New",
+      "ratingAvg": 4.7,
+      "reviewCount": 0,
+      "createdAt": "2026-12-25T13:25:08.769Z",
+      "updatedAt": "2026-12-27T13:25:08.769Z",
+      "sellingMode": "both",
+      "moq": 5,
+      "wholesaleTiers": [
+        {
+          "minQty": 5,
+          "unitPriceUgx": 133400
+        },
+        {
+          "minQty": 20,
+          "unitPriceUgx": 123300
+        },
+        {
+          "minQty": 50,
+          "unitPriceUgx": 113100
+        }
+      ],
+      "approvalStatus": "approved",
+      "isFlashSale": false,
+      "views": 0
+    }
+  ],
+  "sellers": [
+    {
+      "id": "seller_kisakye_official",
+      "name": "Kisakye Official Store",
+      "shopName": "Kisakye Official Store",
+      "shopDescription": "Flagship first-party hardware and verified electronics stocked directly in Kampala with manufacturer warranty.",
+      "city": "Kampala",
+      "country": "Uganda",
+      "sellingMode": "both",
+      "verified": true,
+      "productCount": 5,
+      "wholesaleCount": 5,
+      "retailCount": 5,
+      "followersCount": 0,
+      "joinedAt": "2026-08-30T13:25:08.598Z",
+      "rating": 5
+    },
+    {
+      "id": "seller_kampala_tech",
+      "name": "David Ssemwogerere",
+      "shopName": "Kampala Tech Hub",
+      "shopDescription": "Business laptops, accessories, and genuine charging solutions for students, creators, and offices.",
+      "city": "Kampala",
+      "country": "Uganda",
+      "sellingMode": "both",
+      "verified": true,
+      "productCount": 4,
+      "wholesaleCount": 4,
+      "retailCount": 4,
+      "followersCount": 0,
+      "joinedAt": "2026-09-29T13:25:08.662Z",
+      "rating": 5
+    },
+    {
+      "id": "seller_nile_home",
+      "name": "Grace Namukasa",
+      "shopName": "Nile Home & Audio",
+      "shopDescription": "Modern kitchen appliances, audio gear, and dependable everyday electronics with countrywide delivery.",
+      "city": "Jinja",
+      "country": "Uganda",
+      "sellingMode": "both",
+      "verified": true,
+      "productCount": 3,
+      "wholesaleCount": 3,
+      "retailCount": 3,
+      "followersCount": 0,
+      "joinedAt": "2026-10-29T13:25:08.718Z",
+      "rating": 5
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev_02",
+      "productId": "prod_01",
+      "productName": "Titan Pro 5G Smartphone (256GB)",
+      "sellerId": "seller_kisakye_official",
+      "userId": "buyer_seed_2",
+      "userName": "Prossy Nabirye · Entebbe",
+      "rating": 5,
+      "comment": "Battery comfortably lasts me a full workday on 5G and camera clarity is remarkably sharp.",
+      "createdAt": "2026-12-27T13:25:08.769Z"
+    },
+    {
+      "id": "rev_01",
+      "productId": "prod_01",
+      "productName": "Titan Pro 5G Smartphone (256GB)",
+      "sellerId": "seller_kisakye_official",
+      "userId": "buyer_seed_1",
+      "userName": "Brian Okello · Ntinda",
+      "rating": 5,
+      "comment": "Delivered in Ntinda the same afternoon I paid via MTN MoMo. Sealed box and genuine warranty card inside.",
+      "createdAt": "2026-12-26T13:25:08.769Z"
+    },
+    {
+      "id": "rev_05",
+      "productId": "prod_04",
+      "productName": "65W GaN Charger + 20,000mAh Power Bank Kit",
+      "sellerId": "seller_kampala_tech",
+      "userId": "buyer_seed_5",
+      "userName": "Isaac Tumusiime · Mbarara",
+      "rating": 5,
+      "comment": "Charges both my laptop and phone without overheating. Paid easily with Airtel Money.",
+      "createdAt": "2026-12-26T13:25:08.769Z"
+    },
+    {
+      "id": "rev_03",
+      "productId": "prod_02",
+      "productName": "AeroBook 14 Ultrabook (Core i7 · 16GB)",
+      "sellerId": "seller_kisakye_official",
+      "userId": "buyer_seed_3",
+      "userName": "Samuel Kato · Nakasero",
+      "rating": 5,
+      "comment": "Clean aluminum build, ultra quiet fan, and fast delivery with an accurate UGX receipt.",
+      "createdAt": "2026-12-24T13:25:08.769Z"
+    },
+    {
+      "id": "rev_04",
+      "productId": "prod_03",
+      "productName": "StudioPulse ANC Wireless Headphones",
+      "sellerId": "seller_nile_home",
+      "userId": "buyer_seed_4",
+      "userName": "Amina Nalule · Kololo",
+      "rating": 5,
+      "comment": "Noise cancellation makes remote calls clear even during Kampala rush hour.",
+      "createdAt": "2026-12-23T13:25:08.769Z"
+    },
+    {
+      "id": "rev_06",
+      "productId": "prod_05",
+      "productName": "Nordic Smart Kettle & Brewer Set",
+      "sellerId": "seller_nile_home",
+      "userId": "buyer_seed_6",
+      "userName": "Harriet Akello · Muyenga",
+      "rating": 5,
+      "comment": "Minimalist white finish looks great on the counter and heats water very quickly.",
+      "createdAt": "2026-12-22T13:25:08.769Z"
+    }
+  ],
+  "plans": [
+    {
+      "id": "plan_customer_plus",
+      "code": "CUSTOMER_PLUS_MONTHLY",
+      "name": "Customer Plus Monthly",
+      "targetRole": "customer",
+      "priceUgx": 15000,
+      "durationDays": 30,
+      "description": "Save on Kampala delivery fees and unlock member-only weekly price drops.",
+      "features": [
+        "Free standard Kampala delivery on orders above UGX 150,000",
+        "Early access to Special Offers & New Arrivals",
+        "Priority WhatsApp & order tracking support",
+        "Automatic monthly renewal reminders"
+      ],
+      "active": true,
+      "updatedAt": "2026-12-28T13:25:08.598Z"
+    },
+    {
+      "id": "plan_seller_daily",
+      "code": "SELLER_DAILY",
+      "name": "Seller Daily",
+      "targetRole": "seller",
+      "priceUgx": 1000,
+      "durationDays": 1,
+      "description": "Quick 24-hour seller access to list items and receive Mobile Money orders.",
+      "features": [
+        "24-hour active product publishing",
+        "Dedicated shop storefront profile",
+        "Order notifications & payment tracking",
+        "Instant Ssentezo MoMo activation"
+      ],
+      "active": true,
+      "updatedAt": "2026-12-28T13:57:22.687Z"
+    },
+    {
+      "id": "plan_seller_weekly",
+      "code": "SELLER_WEEKLY",
+      "name": "Seller Weekly",
+      "targetRole": "seller",
+      "priceUgx": 2500,
+      "durationDays": 7,
+      "description": "Ideal for short promotions and weekly stock drops across Uganda.",
+      "features": [
+        "7 days of active product publishing",
+        "Dedicated shop storefront profile",
+        "Order notifications & payment tracking",
+        "Customer review management"
+      ],
+      "active": true,
+      "updatedAt": "2026-12-28T13:57:22.687Z"
+    },
+    {
+      "id": "plan_seller_monthly",
+      "code": "SELLER_MONTHLY",
+      "name": "Seller Monthly",
+      "targetRole": "seller",
+      "priceUgx": 5000,
+      "durationDays": 30,
+      "description": "Full 30-day access for independent merchants selling daily.",
+      "features": [
+        "30 days of active product publishing",
+        "Dedicated shop storefront profile",
+        "Sales reports & payment tracking",
+        "Automatic renewal reminders"
+      ],
+      "active": true,
+      "updatedAt": "2026-12-28T13:57:22.687Z"
+    },
+    {
+      "id": "plan_seller_yearly",
+      "code": "SELLER_YEARLY",
+      "name": "Seller Yearly",
+      "targetRole": "seller",
+      "priceUgx": 30000,
+      "durationDays": 365,
+      "description": "Best value for growing shops — save 50% compared to paying monthly.",
+      "features": [
+        "Full 365 days of product publishing",
+        "Dedicated shop storefront profile",
+        "Sales reports & exportable analytics",
+        "Priority merchant visibility"
+      ],
+      "active": true,
+      "updatedAt": "2026-12-28T13:57:22.687Z"
+    }
+  ],
+  "banners": [
+    {
+      "id": "banner_hero_main",
+      "title": "Modern tech & everyday essentials across Uganda.",
+      "subtitle": "Shop verified smartphones, laptops, audio, and home appliances priced in UGX with instant MTN and Airtel Mobile Money checkout.",
+      "ctaLabel": "Shop Collection",
+      "targetPath": "/shop",
+      "active": true,
+      "placement": "hero",
+      "updatedAt": "2026-12-28T13:25:08.598Z"
+    },
+    {
+      "id": "banner_strip_momo",
+      "title": "Free Kampala delivery on orders over UGX 300,000 · Pay securely with MTN & Airtel Money via Ssentezo.",
+      "subtitle": "Move with the Generation.",
+      "ctaLabel": "View Offers",
+      "targetPath": "/shop?filter=offers",
+      "active": true,
+      "placement": "strip",
+      "updatedAt": "2026-12-28T13:25:08.598Z"
+    }
+  ],
+  "settings": {
+    "siteName": "Kisakye Digital Marketplace",
+    "slogan": "Move with the Generation.",
+    "country": "Uganda",
+    "currency": "UGX",
+    "supportEmail": "support@kisakyedigital.ug",
+    "supportPhone": "+256 700 000 000",
+    "whatsappNumber": "256700000000",
+    "kampalaAddress": "Plot 24, Kampala Road, Suite 204, Kampala, Uganda",
+    "defaultDeliveryFeeUgx": 10000,
+    "freeDeliveryThresholdUgx": 300000,
+    "aboutHeadline": "Built for Uganda’s next generation of digital commerce.",
+    "aboutBody": "Kisakye Digital Marketplace brings together trusted first-party stock and verified independent sellers across Uganda in one fast, transparent platform. Every listing is priced clearly in Uganda Shillings (UGX), backed by real MTN and Airtel Mobile Money checkout through Ssentezo, countrywide delivery coordination, and responsive WhatsApp support.",
+    "privacyUpdatedAt": "2026-12-01",
+    "termsUpdatedAt": "2026-12-01",
+    "ssentezoConfigured": false,
+    "ssentezoWebhookConfigured": false
+  },
+  "needsAdminSetup": false
+}

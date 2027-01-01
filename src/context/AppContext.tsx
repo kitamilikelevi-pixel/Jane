@@ -134,7 +134,17 @@ function updateDocumentMeta(pathname: string, settings: PlatformSettings): void 
   document.title = titles[pathname] || `${settings.siteName} — ${settings.slogan}`;
 }
 
-const APP_BASE = (import.meta.env.BASE_URL || '/').replace(/\/+$/, '');
+const USE_HASH_ROUTING = import.meta.env.BASE_URL === './';
+const APP_BASE = USE_HASH_ROUTING ? '' : (import.meta.env.BASE_URL || '/').replace(/\/+$/, '');
+
+function readCurrentRoute(): string {
+  if (USE_HASH_ROUTING) {
+    const raw = window.location.hash.replace(/^#/, '');
+    if (!raw) return '/';
+    return raw.startsWith('/') ? raw : `/${raw}`;
+  }
+  return `${stripBasePath(window.location.pathname)}${window.location.search}`;
+}
 
 function stripBasePath(pathname: string): string {
   if (APP_BASE && pathname.startsWith(APP_BASE)) {
@@ -150,9 +160,7 @@ function withBasePath(pathWithQuery: string): string {
 }
 
 export function AppProvider({ children }: { children: React.ReactNode }) {
-  const [fullPath, setFullPath] = useState<string>(
-    () => `${stripBasePath(window.location.pathname)}${window.location.search}`,
-  );
+  const [fullPath, setFullPath] = useState<string>(() => readCurrentRoute());
   const [loading, setLoading] = useState(true);
   const [categories, setCategories] = useState<Category[]>([]);
   const [products, setProducts] = useState<Product[]>([]);
@@ -272,10 +280,18 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     const onPop = () => {
-      setFullPath(`${stripBasePath(window.location.pathname)}${window.location.search}`);
+      setFullPath(readCurrentRoute());
     };
     window.addEventListener('popstate', onPop);
-    return () => window.removeEventListener('popstate', onPop);
+    if (USE_HASH_ROUTING) {
+      window.addEventListener('hashchange', onPop);
+    }
+    return () => {
+      window.removeEventListener('popstate', onPop);
+      if (USE_HASH_ROUTING) {
+        window.removeEventListener('hashchange', onPop);
+      }
+    };
   }, []);
 
   const [route, queryStr] = useMemo(() => {
@@ -292,9 +308,15 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
   const navigate = useCallback((target: string) => {
     const normalized = target.startsWith('/') ? target : `/${target}`;
-    const browserPath = withBasePath(normalized);
-    if (window.location.pathname + window.location.search !== browserPath) {
-      window.history.pushState({}, '', browserPath);
+    if (USE_HASH_ROUTING) {
+      if (window.location.hash !== `#${normalized}`) {
+        window.location.hash = normalized;
+      }
+    } else {
+      const browserPath = withBasePath(normalized);
+      if (window.location.pathname + window.location.search !== browserPath) {
+        window.history.pushState({}, '', browserPath);
+      }
     }
     setFullPath(normalized);
     setCartDrawerOpen(false);
